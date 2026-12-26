@@ -1,0 +1,35 @@
+name: Opinion / Opinião
+description: Tell how it was to play. Answer only what you want. / Conte como foi jogar. Responda só o que quiser.
+title: "[Feedback] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Mod version / Versão do mod
+      placeholder: 1.0.0-beta.1
+  - type: dropdown
+    id: played
+    attributes:
+      label: What did you play? / O que você jogou?
+      multiple: true
+      options:
+        - Duel against Angelica / Duelo contra a Angélica
+        - Round table, alone / Mesa redonda, sozinho
+        - Round table, 2 players / Mesa redonda, 2 jogadores
+        - Round table, 3 or 4 players / Mesa redonda, 3 ou 4 jogadores
+  - type: textarea
+    id: understood
+    attributes:
+      label: Did you understand what to do without help? / Você entendeu o que fazer sem ajuda?
+  - type: textarea
+    id: stopped
+    attributes:
+      label: When did you stop playing, and why? / Em que momento parou de jogar, e por quê?
+  - type: textarea
+    id: cards
+    attributes:
+      label: Did any card feel unfair or useless? / Alguma carta pareceu injusta ou inútil?
+  - type: textarea
+    id: else
+    attributes:
+      label: Anything else? / Mais alguma coisa?

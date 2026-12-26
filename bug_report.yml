@@ -1,0 +1,58 @@
+name: Bug / Erro
+description: Something broke or does not work. / Algo quebrou ou não funciona.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: What you were doing, what you expected and what you got. / O que você fazia, o que esperava e o que aconteceu.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where? / Onde?
+      options:
+        - Duel against Angelica / Duelo contra a Angélica
+        - Round table / Mesa redonda
+        - Door or invitation / Porta ou convite
+        - Something else / Outra coisa
+    validations:
+      required: true
+  - type: dropdown
+    id: players
+    attributes:
+      label: How were you playing? / Como você estava jogando?
+      options:
+        - Alone / Sozinho
+        - Open to LAN / Aberto para LAN
+        - Dedicated server / Servidor dedicado
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version / Versão do mod
+      placeholder: 1.0.0-beta.1
+    validations:
+      required: true
+  - type: input
+    id: loader
+    attributes:
+      label: NeoForge and GeckoLib versions / Versões do NeoForge e do GeckoLib
+      placeholder: NeoForge 21.1.268, GeckoLib 4.9.5
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods and shaders / Outros mods e shaders
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: If the game crashed, drag here the newest file from `crash-reports`, or `logs/latest.log`. / Se o jogo travou, arraste para cá o arquivo mais novo de `crash-reports`, ou `logs/latest.log`.
+  - type: textarea
+    id: media
+    attributes:
+      label: Pictures or video / Imagens ou vídeo
